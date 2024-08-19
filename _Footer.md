@@ -16,7 +16,7 @@ Para llevar a cabo el laboratorio y desarrollar la solución de la problemática
 
 ## 4. Desarrollo de la solución
 
-...
+Se plantea a la casa de la familia Pérez como una red local (LAN), también teniendo dispositivos conectados de forma inalámbrica (WLAN). Los dispositivos personales se conectan al router y este al modem. Este último se encuentra se conectado a una red de área amplia (WAN), la cual se encarga de permitir la comunicación entre el servidor de Disney+ y el hogar de la familia Pérez.
 
 ![Imagen](https://github.com/MariSalas23/REDES_LAB_01/blob/main/redes_lab01.jpg)
 
