@@ -17,6 +17,7 @@ Para llevar a cabo el laboratorio y desarrollar la solución de la problemática
 ## 4. Desarrollo de la solución
 
 ...
+
 ![Imagen](https://github.com/MariSalas23/REDES_LAB_01/blob/main/redes_lab01.jpg)
 
 ### Elementos
@@ -49,7 +50,7 @@ Para completar este laboratorio, el mayor desafío encontrado fue lograr la func
 En conclusión, la propuesta de la red para permitir que la familia Pérez pueda navegar por el sitio web de disneyplus.com desde sus dispositivos ha sido exitosa. Sin embargo, durante el desarrollo de la solución se presentaron desafíos ya que se contaba con poca experiencia utilizando Cisco Packet Tracer y se trataba del primer laboratorio. Por ende, este trabajo reforzó los conocimientos del grupo acerca de no solo el diseño de una red para ser aplicada en una situación de la vida real, si no también del programa de Cisco.
 
 ## 7. Referencias
-[1] "Cisco Packet Tracer", *Cisco Systems*, 2024. [Enlace]. Disponibilidad: https://www.netacad.com/courses/networking/
+[1] "Cisco Packet Tracer", *Cisco Systems*, 2024. [Enlace]. Disponible: https://www.netacad.com/courses/networking/
 
 [2] "Sketching 3D Illustrations of Interior Spaces", *Pngtree*, 2023. Accedido el 19 de agosto de 2024. [En línea]. Disponible: https://es.pngtree.com/freebackground/sketching-3d-illustrations-of-interior-spaces_5812116.html
 
