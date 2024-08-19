@@ -17,7 +17,7 @@ Para llevar a cabo el laboratorio y desarrollar la solución de la problemática
 ## 4. Desarrollo de la solución
 
 ...
-![Imagen](redes_lab01.jpg)
+![Imagen](https://github.com/MariSalas23/REDES_LAB_01/blob/main/redes_lab01.jpg)
 
 ### Elementos
 - **Servidor:** disneyplus.com
